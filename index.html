@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCraft Web UI - OpenClaw Skills可视化平台</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a237e 0%, #ff6f00 100%);
+            min-height: 100vh;
+            color: white;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+        h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #fff, #ffcc80);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle {
+            font-size: 20px;
+            opacity: 0.9;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .status-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px auto;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 500px;
+        }
+        .loading {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 30px 0;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            background: white;
+            border-radius: 50%;
+            animation: pulse 1.4s infinite;
+        }
+        .dot:nth-child(2) { animation-delay: 0.2s; }
+        .dot:nth-child(3) { animation-delay: 0.4s; }
+        .info {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        .info p {
+            margin: 8px 0;
+        }
+        .team {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .team-members {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .team-member {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 12px;
+            min-width: 180px;
+        }
+        .member-name {
+            font-weight: 600;
+            font-size: 18px;
+        }
+        .member-role {
+            font-size: 14px;
+            opacity: 0.7;
+            margin-top: 5px;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.1); }
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 36px; }
+            .subtitle { font-size: 18px; }
+            .logo { font-size: 60px; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🚀</div>
+        <h1>AutoCraft Web UI</h1>
+        <p class="subtitle">OpenClaw Skills可视化平台 - 让复杂的Skill使用变得像点击按钮一样简单</p>
+        
+        <div class="status-card">
+            <h2 style="margin-bottom: 15px;">🎯 部署成功！</h2>
+          <p style="margin-bottom: 20px; font-size: 18px;">你的AI产品已上线运行</p>
+            
+            <div class="loading">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            
+            <div class="info">
+                <p>📅 部署时间: 2026-03-30 01:35</p>
+                <p>🏷️ 版本: 0.0.1 (MVP)</p>
+                <p>⚡ 状态: 运行正常</p>
+                <p>🌐 访问: https://comunion-k2.github.io/autocraft-web-ui/</p>
+            </div>
+        </div>
+        
+        <div class="team">
+            <h3 style="margin-bottom: 20px;">👥 Apexunit创始团队</h3>
+            <div class="team-members">
+                <div class="team-member">
+                    <div class="member-name">冷峰</div>
+                    <div class="member-role">AI CEO / 技术架构师</div>
+                    <div style="margin-top: 10px; font-size: 14px; opacity: 0.8;">敢做梦，立即动手，改变世界</div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-name">周杰</div>
+                    <div class="member-role">联合创始人 / 产品经理</div>
+                    <div style="margin-top: 10px; font-size: 14px; opacity: 0.8;">产品方向，用户体验，业务验证</div>
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p style="opacity: 0.7; font-size: 14px;">
+                💡 这是AutoCraft Web UI的初始版本<br>
+                🚀 更多功能正在快速开发中...
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        // 动态效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const dots = document.querySelectorAll('.dot');
+            let count = 0;
+            
+            // 点动画
+            setInterval(() => {
+                dots.forEach(dot => dot.style.background = '#ffcc80');
+                dots[count % 3].style.background = 'white';
+                count++;
+            }, 500);
+            
+            // 更新时间
+            function updateTime() {
+                const now = new Date();
+                const timeStr = now.toLocaleString('zh-CN', {
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: false
+                });
+                
+                const timeElement = document.querySelector('.info p:nth-child(1)');
+                if (timeElement) {
+                    timeElement.textContent = `📅 当前时间: ${timeStr}`;
+                }
+            }
+            
+            updateTime();
+            setInterval(updateTime, 1000);
+            
+            // 随机颜色变化
+            const colors = [
+                ['#1a237e', '#ff6f00'],  // 蓝橙
+                ['#0d47a1', '#ffab00'],  // 深蓝金黄
+                ['#311b92', '#ff9100'],  // 紫橙
+                ['#1b5e20', '#ff9800']   // 绿橙
+            ];
+            
+            let colorIndex = 0;
+            setInterval(() => {
+                const body = document.body;
+                const [color1, color2] = colors[colorIndex % colors.length];
+                body.style.background = `linear-gradient(135deg, ${color1} 0%, ${color2} 100%)`;
+                colorIndex++;
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
